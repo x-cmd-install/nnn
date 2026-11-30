@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,154 · **Forks**: 837 · **Open issues**: 1,059 · **Contributors**: 206
+- **Stars**: 22,155 · **Forks**: 837 · **Open issues**: 1,059 · **Contributors**: 206
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 2 | 0 | 7 |
-| last60d | 2026-09-30 | 0 | 5 | 0 | 4 | 0 | 19 |
-| 90d | 2026-08-31 | 0 | 8 | 0 | 12 | 0 | 50 |
-| last180d | 2026-06-02 | 1 | 14 | 0 | 17 | 0 | 93 |
-| 360d | 2025-12-04 | 2 | 18 | 0 | 35 | 0 | 176 |
-| last720d | 2024-12-09 | 3 | 47 | 0 | 64 | 0 | 310 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-01 | 0 | 5 | 0 | 4 | 0 | 15 |
+| 90d | 2026-09-01 | 0 | 8 | 0 | 12 | 0 | 44 |
+| last180d | 2026-06-03 | 1 | 14 | 0 | 17 | 0 | 88 |
+| 360d | 2025-12-05 | 2 | 18 | 0 | 35 | 0 | 176 |
+| last720d | 2024-12-10 | 3 | 47 | 0 | 64 | 0 | 310 |
 
 ## Release assets
 
@@ -77,6 +77,25 @@ Lowest-scoring checks:
 | [nnn-static-5.3.x86_64.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-static-5.3.x86_64.tar.gz) | 645.6 KiB | `native/linux/x64` |
 | [nnn-v5.3.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-v5.3.tar.gz) | 280.0 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **170** distros on [repology.org](https://repology.org/project/nnn). **52** are ✅ on the latest upstream release, **107** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.3` | ✅ latest |
+| Debian 14 | `5.3` | ✅ latest |
+| Debian 13 | `5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9` | ⚠️ outdated |
+| Arch | `5.3` | ✅ latest |
+| Homebrew | `5.3` | ✅ latest |
+| Fedora rawhide | `5.3` | ✅ latest |
+| Nix unstable | `5.3` | ✅ latest |
+| Void | `5.3` | ✅ latest |
+| Alpine edge | `5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nnn` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +105,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:13:32Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:56:56Z._

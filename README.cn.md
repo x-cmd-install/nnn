@@ -47,7 +47,7 @@ x install nnn
 
 ## 流行度
 
-- **Star**: 22,154 · **Fork**: 837 · **开放 issue**: 1,059 · **贡献者**: 206
+- **Star**: 22,155 · **Fork**: 837 · **开放 issue**: 1,059 · **贡献者**: 206
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install nnn
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 2 | 0 | 7 |
-| last60d | 2026-09-30 | 0 | 5 | 0 | 4 | 0 | 19 |
-| 90d | 2026-08-31 | 0 | 8 | 0 | 12 | 0 | 50 |
-| last180d | 2026-06-02 | 1 | 14 | 0 | 17 | 0 | 93 |
-| 360d | 2025-12-04 | 2 | 18 | 0 | 35 | 0 | 176 |
-| last720d | 2024-12-09 | 3 | 47 | 0 | 64 | 0 | 310 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-01 | 0 | 5 | 0 | 4 | 0 | 15 |
+| 90d | 2026-09-01 | 0 | 8 | 0 | 12 | 0 | 44 |
+| last180d | 2026-06-03 | 1 | 14 | 0 | 17 | 0 | 88 |
+| 360d | 2025-12-05 | 2 | 18 | 0 | 35 | 0 | 176 |
+| last720d | 2024-12-10 | 3 | 47 | 0 | 64 | 0 | 310 |
 
 ## Release 资产
 
@@ -77,6 +77,25 @@ x install nnn
 | [nnn-static-5.3.x86_64.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-static-5.3.x86_64.tar.gz) | 645.6 KiB | `native/linux/x64` |
 | [nnn-v5.3.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-v5.3.tar.gz) | 280.0 KiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nnn) 上共有 **170** 个发行版报告此项目。**52** 个 ✅ 已是最新上游版本，**107** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.3` | ✅ latest |
+| Debian 14 | `5.3` | ✅ latest |
+| Debian 13 | `5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9` | ⚠️ outdated |
+| Arch | `5.3` | ✅ latest |
+| Homebrew | `5.3` | ✅ latest |
+| Fedora rawhide | `5.3` | ✅ latest |
+| Nix unstable | `5.3` | ✅ latest |
+| Void | `5.3` | ✅ latest |
+| Alpine edge | `5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 nnn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nnn` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +105,4 @@ nnn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:13:33Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T07:56:57Z._
