@@ -1,27 +1,60 @@
-- repo: chimera
-  subrepo: user
+- repo: pardus_21
+  subrepo: main
   srcname: nnn
-  binname: nnn-fishcomp
-  visiblename: nnn-fishcomp
-  version: "5.3"
-  origversion: 5.3-r0
-  status: newest
-  summary: Unorthodox terminal file manager (fish completions)
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "4.9"
-  origversion: 4.9-r0
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "3.5"
+  origversion: 3.5-1
   status: outdated
-  summary: nnn official plugins
   maintainers:
-    - jakub@jirutka.cz
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: pclinuxos
+  srcname: nnn
+  visiblename: nnn
+  version: 4.1.1
+  origversion: 4.1.1-1pclos2021
+  status: outdated
+  summary: Console terminal file browser for X
+  categories:
+    - File tools
+- repo: wikidata
+  srcname: Q69904311
+  visiblename: nnn
+  version: "5.3"
+  origversion: null
+  status: newest
+  summary: free and open-source terminal file manager
   licenses:
-    - BSD-2-Clause
+    - 2-clause BSD License
 - repo: aerynos
   srcname: nnn
   visiblename: nnn
@@ -122,6 +155,17 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
+- repo: chimera
+  subrepo: user
+  srcname: nnn
+  binname: nnn-zshcomp
+  visiblename: nnn-zshcomp
+  version: "5.3"
+  origversion: 5.3-r0
+  status: newest
+  summary: Unorthodox terminal file manager (zsh completions)
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_3_18
   subrepo: community
   srcname: nnn
@@ -213,537 +257,509 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
-- repo: artix
-  subrepo: world
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_19
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
   srcname: nnn
   binname: nnn
+  visiblename: nnn
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_21
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "5.0"
+  origversion: 5.0-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "5.1"
+  origversion: 5.1-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn-plugins
+  visiblename: nnn-plugins
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: nnn official plugins
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: nnn
+  binname: nnn-zsh-completion
+  visiblename: nnn-zsh-completion
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: nnn
+  binname: nnn-bash-completion
+  visiblename: nnn-bash-completion
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: Bash completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: nnn
+  binname: nnn-doc
+  visiblename: nnn-doc
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: The unorthodox terminal file manager (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: nnn
+  binname: nnn-fish-completion
+  visiblename: nnn-fish-completion
+  version: "5.2"
+  origversion: 5.2-r0
+  status: outdated
+  summary: Fish completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: chromebrew
+  srcname: nnn
   visiblename: nnn
   version: "5.3"
-  origversion: 5.3-1
+  origversion: null
   status: newest
-  summary: The fastest terminal file manager ever written.
+  summary: Full-featured terminal file manager.
   licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_19
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: nnn official plugins
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: nnn official plugins
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_21
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "5.0"
-  origversion: 5.0-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: nnn official plugins
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_stable
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: nnn official plugins
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "5.1"
-  origversion: 5.1-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn-plugins
-  visiblename: nnn-plugins
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: nnn official plugins
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_testing
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: alpine_3_24
-  subrepo: community
-  srcname: nnn
-  binname: nnn-zsh-completion
-  visiblename: nnn-zsh-completion
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: Zsh completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: nnn
-  binname: nnn-bash-completion
-  visiblename: nnn-bash-completion
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: Bash completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: nnn
-  binname: nnn-doc
-  visiblename: nnn-doc
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: The unorthodox terminal file manager (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: nnn
-  binname: nnn-fish-completion
-  visiblename: nnn-fish-completion
-  version: "5.2"
-  origversion: 5.2-r0
-  status: outdated
-  summary: Fish completions for nnn
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
+    - BSD-2 Clause
 - repo: alpine_edge
   subrepo: community
   srcname: nnn
@@ -850,6 +866,17 @@
     - daringcuteseal@aur
   licenses:
     - BSD
+- repo: artix
+  subrepo: world
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
+  licenses:
+    - BSD-2-Clause
 - repo: chimera
   subrepo: user
   srcname: nnn
@@ -886,6 +913,17 @@
 - repo: chimera
   subrepo: user
   srcname: nnn
+  binname: nnn-fishcomp
+  visiblename: nnn-fishcomp
+  version: "5.3"
+  origversion: 5.3-r0
+  status: newest
+  summary: Unorthodox terminal file manager (fish completions)
+  licenses:
+    - BSD-2-Clause
+- repo: chimera
+  subrepo: user
+  srcname: nnn
   binname: nnn-man
   visiblename: nnn-man
   version: "5.3"
@@ -894,26 +932,6 @@
   summary: Unorthodox terminal file manager (manual pages)
   licenses:
     - BSD-2-Clause
-- repo: chimera
-  subrepo: user
-  srcname: nnn
-  binname: nnn-zshcomp
-  visiblename: nnn-zshcomp
-  version: "5.3"
-  origversion: 5.3-r0
-  status: newest
-  summary: Unorthodox terminal file manager (zsh completions)
-  licenses:
-    - BSD-2-Clause
-- repo: chromebrew
-  srcname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: null
-  status: newest
-  summary: Full-featured terminal file manager.
-  licenses:
-    - BSD-2 Clause
 - repo: crux_37
   subrepo: contrib
   srcname: nnn
@@ -1040,6 +1058,19 @@
     - szlin@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
 - repo: epel_7
   srcname: nnn
   visiblename: nnn
@@ -1142,20 +1173,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-1.fc41
-  status: outdated
-  summary: The missing terminal file browser for X
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: nnn
   binnames:
@@ -1164,6 +1181,20 @@
   version: "5.0"
   origversion: 5.0-1.fc41
   status: legacy
+  summary: The missing terminal file browser for X
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-1.fc41
+  status: outdated
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1225,6 +1256,20 @@
     - BSD-2-Clause
   categories:
     - Unspecified
+- repo: solus
+  srcname: nnn
+  binname: nnn-dbginfo
+  visiblename: nnn-dbginfo
+  version: "5.3"
+  origversion: null
+  status: newest
+  summary: Debug symbols for nnn
+  maintainers:
+    - david@davidjharder.ca
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - debug
 - repo: fedora_44
   subrepo: updates
   srcname: nnn
@@ -1307,6 +1352,17 @@
     - BSD-2
   categories:
     - app-misc
+- repo: parabola
+  subrepo: extra
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
+  licenses:
+    - BSD-2-Clause
 - repo: gentoo
   srcname: app-misc/nnn
   visiblename: app-misc/nnn
@@ -1684,65 +1740,6 @@
     - pepe.schlehofer@gmail.com
   categories:
     - utils
-- repo: parabola
-  subrepo: extra
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  summary: The fastest terminal file manager ever written.
-  licenses:
-    - BSD-2-Clause
-- repo: pardus_21
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "3.5"
-  origversion: 3.5-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: nnn
-  visiblename: nnn
-  version: 4.1.1
-  origversion: 4.1.1-1pclos2021
-  status: outdated
-  summary: Console terminal file browser for X
-  categories:
-    - File tools
 - repo: pisi_main
   subrepo: main
   srcname: util/misc/nnn
@@ -1799,19 +1796,6 @@
   version: "5.3"
   origversion: 5.3-1
   status: newest
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "2.2"
-  origversion: 2.2-2
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: nnn
@@ -1846,6 +1830,32 @@
   visiblename: nnn
   version: "4.7"
   origversion: 4.7-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-1
   status: outdated
   maintainers:
     - szlin@debian.org
@@ -1941,20 +1951,6 @@
     - BSD-2-Clause
   categories:
     - system.utils
-- repo: solus
-  srcname: nnn
-  binname: nnn-dbginfo
-  visiblename: nnn-dbginfo
-  version: "5.3"
-  origversion: null
-  status: newest
-  summary: Debug symbols for nnn
-  maintainers:
-    - david@davidjharder.ca
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - debug
 - repo: spack
   srcname: nnn
   visiblename: nnn
@@ -2147,12 +2143,3 @@
   summary: Free, fast, friendly file browser
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q69904311
-  visiblename: nnn
-  version: "5.3"
-  origversion: null
-  status: newest
-  summary: free and open-source terminal file manager
-  licenses:
-    - 2-clause BSD License
