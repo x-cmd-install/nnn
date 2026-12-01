@@ -30,8 +30,8 @@ x install nnn
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -47,7 +47,7 @@ x install nnn
 
 ## 流行度
 
-- **Star**: 22,155 · **Fork**: 837 · **开放 issue**: 1,059 · **贡献者**: 206
+- **Star**: 22,159 · **Fork**: 837 · **开放 issue**: 1,059 · **贡献者**: 206
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install nnn
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-01 | 0 | 5 | 0 | 4 | 0 | 15 |
-| 90d | 2026-09-01 | 0 | 8 | 0 | 12 | 0 | 44 |
-| last180d | 2026-06-03 | 1 | 14 | 0 | 17 | 0 | 88 |
-| 360d | 2025-12-05 | 2 | 18 | 0 | 35 | 0 | 176 |
-| last720d | 2024-12-10 | 3 | 47 | 0 | 64 | 0 | 310 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 0 | 5 | 0 | 4 | 0 | 15 |
+| 90d | 2026-09-02 | 0 | 8 | 0 | 11 | 0 | 44 |
+| last180d | 2026-06-04 | 1 | 13 | 0 | 17 | 0 | 88 |
+| 360d | 2025-12-06 | 2 | 18 | 0 | 35 | 0 | 176 |
+| last720d | 2024-12-11 | 3 | 47 | 0 | 64 | 0 | 310 |
 
 ## Release 资产
 
@@ -79,7 +79,7 @@ x install nnn
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/nnn) 上共有 **170** 个发行版报告此项目。**52** 个 ✅ 已是最新上游版本，**107** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/nnn) 上共有 **162** 个发行版报告此项目。**52** 个 ✅ 已是最新上游版本，**100** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -105,4 +105,4 @@ nnn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T07:56:57Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:56:04Z._
