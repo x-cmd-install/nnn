@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3` (2026-08-15)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-12-07
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 22,168 · **Forks**: 836 · **Open issues**: 1,059 · **Contributors**: 206
+- **Stars**: 22,169 · **Forks**: 838 · **Open issues**: 1,060 · **Contributors**: 207
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 689 · **Open PRs**: 0 · **Closed issues**: 1058 · **Open issues**: 1 · **Commits**: 4706
+- **Releases**: 44 · **Merged PRs**: 690 · **Open PRs**: 1 · **Closed issues**: 1058 · **Open issues**: 2 · **Commits**: 4708
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-07 | 0 | 5 | 0 | 4 | 0 | 15 |
-| 90d | 2026-09-07 | 0 | 8 | 0 | 11 | 0 | 44 |
-| last180d | 2026-06-09 | 1 | 12 | 0 | 17 | 0 | 88 |
-| 360d | 2025-12-11 | 2 | 18 | 0 | 35 | 0 | 176 |
-| last720d | 2024-12-16 | 3 | 44 | 0 | 63 | 0 | 308 |
+| 30d | 2026-11-08 | 0 | 1 | 1 | 0 | 1 | 4 |
+| last60d | 2026-10-09 | 0 | 6 | 1 | 4 | 1 | 13 |
+| 90d | 2026-09-09 | 0 | 7 | 1 | 11 | 1 | 43 |
+| last180d | 2026-06-11 | 1 | 12 | 1 | 17 | 1 | 88 |
+| 360d | 2025-12-13 | 2 | 19 | 1 | 35 | 1 | 173 |
+| last720d | 2024-12-18 | 3 | 44 | 1 | 63 | 1 | 307 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:14:30Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:10:49Z._
