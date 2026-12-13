@@ -14,14 +14,14 @@ x install nnn
 
 ## Code insight
 
-Total: **18,735** lines of code across **80** files in the top 5 languages.
+Total: **18,743** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 8,907 | 882 | 1,662 | 3 |
 | CHeader | 4,431 | 281 | 89 | 7 |
 | Sh | 2,732 | 1,168 | 578 | 60 |
-| Bash | 1,357 | 317 | 152 | 8 |
+| Bash | 1,365 | 319 | 152 | 8 |
 | Makefile | 520 | 27 | 108 | 2 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3` (2026-08-15)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 22,176 · **Forks**: 839 · **Open issues**: 1,060 · **Contributors**: 208
+- **Stars**: 22,178 · **Forks**: 839 · **Open issues**: 1,060 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 691 · **Open PRs**: 1 · **Closed issues**: 1059 · **Open issues**: 1 · **Commits**: 4710
+- **Releases**: 44 · **Merged PRs**: 692 · **Open PRs**: 0 · **Closed issues**: 1059 · **Open issues**: 1 · **Commits**: 4714
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-13 | 0 | 7 | 1 | 5 | 0 | 14 |
-| 90d | 2026-09-13 | 0 | 8 | 1 | 10 | 0 | 44 |
-| last180d | 2026-06-15 | 1 | 13 | 1 | 18 | 0 | 89 |
-| 360d | 2025-12-17 | 2 | 20 | 1 | 36 | 0 | 174 |
-| last720d | 2024-12-22 | 3 | 44 | 1 | 64 | 0 | 306 |
+| 30d | 2026-11-13 | 0 | 3 | 0 | 1 | 0 | 8 |
+| last60d | 2026-10-14 | 0 | 8 | 0 | 5 | 0 | 14 |
+| 90d | 2026-09-14 | 0 | 9 | 0 | 10 | 0 | 39 |
+| last180d | 2026-06-16 | 1 | 14 | 0 | 18 | 0 | 92 |
+| 360d | 2025-12-18 | 2 | 21 | 0 | 36 | 0 | 175 |
+| last720d | 2024-12-23 | 3 | 45 | 0 | 64 | 0 | 310 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:40:20Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:12:47Z._
