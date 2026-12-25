@@ -1,14 +1,64 @@
-- repo: alpine_3_20
-  subrepo: community
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "4.7"
+  origversion: 4.7-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: manjaro_testing
+  subrepo: extra
   srcname: nnn
   binname: nnn
   visiblename: nnn
-  version: "4.9"
-  origversion: 4.9-r0
-  status: outdated
-  summary: The unorthodox terminal file manager
-  maintainers:
-    - jakub@jirutka.cz
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
   licenses:
     - BSD-2-Clause
 - repo: aerynos
@@ -98,6 +148,17 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_3_19
   subrepo: community
   srcname: nnn
@@ -172,6 +233,19 @@
   origversion: 4.9-r0
   status: outdated
   summary: Zsh completions for nnn
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "4.9"
+  origversion: 4.9-r0
+  status: outdated
+  summary: The unorthodox terminal file manager
   maintainers:
     - jakub@jirutka.cz
   licenses:
@@ -696,6 +770,16 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
+- repo: crux_37
+  subrepo: contrib
+  srcname: nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: null
+  status: outdated
+  summary: Tiny, lightning fast, feature-packed file manager
+  maintainers:
+    - tbier@posteo.de
 - repo: alpine_edge
   subrepo: community
   srcname: nnn
@@ -875,16 +959,6 @@
   summary: Full-featured terminal file manager.
   licenses:
     - BSD-2 Clause
-- repo: crux_37
-  subrepo: contrib
-  srcname: nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: null
-  status: outdated
-  summary: Tiny, lightning fast, feature-packed file manager
-  maintainers:
-    - tbier@posteo.de
 - repo: crux_38
   subrepo: contrib
   srcname: nnn
@@ -1084,20 +1158,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-1.fc41
-  status: outdated
-  summary: The missing terminal file browser for X
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: nnn
   binnames:
@@ -1111,15 +1171,15 @@
     - BSD-2-Clause
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: release
+- repo: fedora_41
+  subrepo: updates
   srcname: nnn
   binnames:
     - nnn
   visiblename: nnn
   version: "5.1"
-  origversion: 5.1-1.fc42
-  status: legacy
+  origversion: 5.1-1.fc41
+  status: outdated
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1134,6 +1194,20 @@
   version: "5.2"
   origversion: 5.2-1.fc42
   status: outdated
+  summary: The missing terminal file browser for X
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.1"
+  origversion: 5.1-1.fc42
+  status: legacy
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1168,20 +1242,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1.fc44
-  status: newest
-  summary: The missing terminal file browser for X
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: nnn
   binnames:
@@ -1190,6 +1250,20 @@
   version: "5.2"
   origversion: 5.2-1.fc44
   status: legacy
+  summary: The missing terminal file browser for X
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1.fc44
+  status: newest
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1378,28 +1452,6 @@
   categories:
     - sysutils
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  summary: The fastest terminal file manager ever written.
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  summary: The fastest terminal file manager ever written.
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_unstable
   subrepo: extra
   srcname: nnn
   binname: nnn
@@ -1651,7 +1703,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: nnn
   binnames:
     - nnn
@@ -1664,7 +1716,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: nnn
   binnames:
     - nnn
@@ -1749,58 +1801,6 @@
   visiblename: nnn
   version: "3.5"
   origversion: 3.5-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "4.7"
-  origversion: 4.7-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: 5.1-1
   status: outdated
   maintainers:
     - szlin@debian.org
@@ -2135,6 +2135,31 @@
     - szlin@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: nnn-git
+  binname: nnn-git
+  visiblename: nnn-git
+  version: 4.6.r48.gf89ba775
+  origversion: 4.6.r48.gf89ba775-1
+  status: rolling
+  summary: The fastest terminal file manager ever written.
+  maintainers:
+    - env25@aur
+    - stig124@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: nnn-icons
+  binname: nnn-icons
+  visiblename: nnn-icons
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written. (with icon support)
+  maintainers:
+    - daringcuteseal@aur
+  licenses:
+    - BSD
 - repo: void_x86_64
   subrepo: x86_64
   srcname: nnn
@@ -2158,12 +2183,3 @@
   summary: The fastest terminal file manager ever written.
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q69904311
-  visiblename: nnn
-  version: "5.3"
-  origversion: null
-  status: newest
-  summary: free and open-source terminal file manager
-  licenses:
-    - 2-clause BSD License
