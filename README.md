@@ -14,11 +14,11 @@ x install nnn
 
 ## Code insight
 
-Total: **18,743** lines of code across **80** files in the top 5 languages.
+Total: **18,744** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 8,907 | 882 | 1,662 | 3 |
+| C | 8,908 | 882 | 1,662 | 3 |
 | CHeader | 4,431 | 281 | 89 | 7 |
 | Sh | 2,732 | 1,168 | 578 | 60 |
 | Bash | 1,365 | 319 | 152 | 8 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3` (2026-08-15)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-26
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 22,217 · **Forks**: 837 · **Open issues**: 1,061 · **Contributors**: 209
+- **Stars**: 22,216 · **Forks**: 839 · **Open issues**: 1,061 · **Contributors**: 210
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 692 · **Open PRs**: 0 · **Closed issues**: 1060 · **Open issues**: 1 · **Commits**: 4714
+- **Releases**: 44 · **Merged PRs**: 693 · **Open PRs**: 1 · **Closed issues**: 1060 · **Open issues**: 1 · **Commits**: 4716
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 0 | 2 | 0 | 5 |
-| last60d | 2026-10-27 | 0 | 3 | 0 | 4 | 0 | 12 |
-| 90d | 2026-09-27 | 0 | 8 | 0 | 6 | 0 | 31 |
-| last180d | 2026-06-29 | 1 | 14 | 0 | 18 | 0 | 92 |
-| 360d | 2025-12-31 | 2 | 19 | 0 | 37 | 0 | 174 |
-| last720d | 2025-01-05 | 3 | 41 | 0 | 65 | 0 | 310 |
+| 30d | 2026-11-27 | 0 | 4 | 1 | 2 | 0 | 6 |
+| last60d | 2026-10-28 | 0 | 4 | 1 | 4 | 0 | 13 |
+| 90d | 2026-09-28 | 0 | 9 | 1 | 6 | 0 | 32 |
+| last180d | 2026-06-30 | 1 | 15 | 1 | 18 | 0 | 93 |
+| 360d | 2026-01-01 | 2 | 20 | 1 | 37 | 0 | 175 |
+| last720d | 2025-01-06 | 3 | 42 | 1 | 65 | 0 | 299 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:29:23Z._
