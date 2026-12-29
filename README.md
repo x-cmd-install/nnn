@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 5 | 1 | 2 | 0 | 7 |
-| last60d | 2026-10-29 | 0 | 5 | 1 | 4 | 0 | 10 |
-| 90d | 2026-09-29 | 0 | 10 | 1 | 6 | 0 | 22 |
-| last180d | 2026-07-01 | 1 | 16 | 1 | 18 | 0 | 93 |
-| 360d | 2026-01-02 | 2 | 21 | 1 | 37 | 0 | 175 |
-| last720d | 2025-01-07 | 3 | 43 | 1 | 65 | 0 | 296 |
+| 30d | 2026-11-29 | 0 | 5 | 1 | 2 | 0 | 7 |
+| last60d | 2026-10-30 | 0 | 5 | 1 | 4 | 0 | 10 |
+| 90d | 2026-09-30 | 0 | 10 | 1 | 6 | 0 | 22 |
+| last180d | 2026-07-02 | 1 | 16 | 1 | 18 | 0 | 93 |
+| 360d | 2026-01-03 | 2 | 21 | 1 | 37 | 0 | 175 |
+| last720d | 2025-01-08 | 3 | 43 | 1 | 65 | 0 | 296 |
 
 ## Release assets
 
@@ -77,6 +77,25 @@ Lowest-scoring checks:
 | [nnn-static-5.3.x86_64.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-static-5.3.x86_64.tar.gz) | 645.6 KiB | `native/linux/x64` |
 | [nnn-v5.3.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-v5.3.tar.gz) | 280.0 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **173** distros on [repology.org](https://repology.org/project/nnn). **57** are ✅ on the latest upstream release, **105** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.3` | ✅ latest |
+| Debian 14 | `5.3` | ✅ latest |
+| Debian 13 | `5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9` | ⚠️ outdated |
+| Arch | `5.3` | ✅ latest |
+| Homebrew | `5.3` | ✅ latest |
+| Fedora rawhide | `5.3` | ✅ latest |
+| Nix unstable | `5.3` | ✅ latest |
+| Void | `5.3` | ✅ latest |
+| Alpine edge | `5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nnn` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +105,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:58:40Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:08Z._
