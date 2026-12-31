@@ -26,13 +26,13 @@ Total: **18,801** lines of code across **80** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **6.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,222 · **Forks**: 840 · **Open issues**: 1,061 · **Contributors**: 212
+- **Stars**: 22,221 · **Forks**: 842 · **Open issues**: 1,061 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 695 · **Open PRs**: 0 · **Closed issues**: 1060 · **Open issues**: 1 · **Commits**: 4718
+- **Releases**: 44 · **Merged PRs**: 695 · **Open PRs**: 2 · **Closed issues**: 1060 · **Open issues**: 1 · **Commits**: 4718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 0 | 2 | 0 | 8 |
-| last60d | 2026-10-31 | 0 | 6 | 0 | 3 | 0 | 11 |
-| 90d | 2026-10-01 | 0 | 11 | 0 | 6 | 0 | 23 |
-| last180d | 2026-07-03 | 1 | 17 | 0 | 18 | 0 | 94 |
-| 360d | 2026-01-04 | 2 | 22 | 0 | 37 | 0 | 176 |
-| last720d | 2025-01-09 | 3 | 44 | 0 | 65 | 0 | 297 |
+| 30d | 2026-12-01 | 0 | 6 | 2 | 2 | 0 | 8 |
+| last60d | 2026-11-01 | 0 | 6 | 2 | 2 | 0 | 11 |
+| 90d | 2026-10-02 | 0 | 11 | 2 | 6 | 0 | 23 |
+| last180d | 2026-07-04 | 1 | 17 | 2 | 18 | 0 | 94 |
+| 360d | 2026-01-05 | 2 | 22 | 2 | 37 | 0 | 176 |
+| last720d | 2025-01-10 | 3 | 44 | 2 | 65 | 0 | 297 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:59:14Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:12Z._

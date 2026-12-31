@@ -26,13 +26,13 @@ x install nnn
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.8 / 10**
+总评分: **6.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 5/25 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install nnn
 
 ## 流行度
 
-- **Star**: 22,222 · **Fork**: 840 · **开放 issue**: 1,061 · **贡献者**: 212
+- **Star**: 22,221 · **Fork**: 842 · **开放 issue**: 1,061 · **贡献者**: 212
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 695 · **开放 PR**: 0 · **已关闭 issue**: 1060 · **开放 issue**: 1 · **提交数**: 4718
+- **发布数**: 44 · **已合并 PR**: 695 · **开放 PR**: 2 · **已关闭 issue**: 1060 · **开放 issue**: 1 · **提交数**: 4718
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 0 | 2 | 0 | 8 |
-| last60d | 2026-10-31 | 0 | 6 | 0 | 3 | 0 | 11 |
-| 90d | 2026-10-01 | 0 | 11 | 0 | 6 | 0 | 23 |
-| last180d | 2026-07-03 | 1 | 17 | 0 | 18 | 0 | 94 |
-| 360d | 2026-01-04 | 2 | 22 | 0 | 37 | 0 | 176 |
-| last720d | 2025-01-09 | 3 | 44 | 0 | 65 | 0 | 297 |
+| 30d | 2026-12-01 | 0 | 6 | 2 | 2 | 0 | 8 |
+| last60d | 2026-11-01 | 0 | 6 | 2 | 2 | 0 | 11 |
+| 90d | 2026-10-02 | 0 | 11 | 2 | 6 | 0 | 23 |
+| last180d | 2026-07-04 | 1 | 17 | 2 | 18 | 0 | 94 |
+| 360d | 2026-01-05 | 2 | 22 | 2 | 37 | 0 | 176 |
+| last720d | 2025-01-10 | 3 | 44 | 2 | 65 | 0 | 297 |
 
 ## Release 资产
 
@@ -86,4 +86,4 @@ nnn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:59:15Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:01:13Z._
