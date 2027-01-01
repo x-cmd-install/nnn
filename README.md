@@ -14,11 +14,11 @@ x install nnn
 
 ## Code insight
 
-Total: **18,801** lines of code across **80** files in the top 5 languages.
+Total: **18,562** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 8,904 | 883 | 1,664 | 3 |
+| C | 8,905 | 883 | 1,665 | 3 |
 | CHeader | 4,431 | 281 | 89 | 7 |
 | Sh | 2,732 | 1,168 | 578 | 60 |
 | Bash | 1,365 | 319 | 152 | 8 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3` (2026-08-15)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 22,221 · **Forks**: 842 · **Open issues**: 1,061 · **Contributors**: 212
+- **Stars**: 22,225 · **Forks**: 843 · **Open issues**: 1,062 · **Contributors**: 214
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 695 · **Open PRs**: 2 · **Closed issues**: 1060 · **Open issues**: 1 · **Commits**: 4718
+- **Releases**: 44 · **Merged PRs**: 697 · **Open PRs**: 1 · **Closed issues**: 1060 · **Open issues**: 2 · **Commits**: 4723
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 6 | 2 | 2 | 0 | 8 |
-| last60d | 2026-11-01 | 0 | 6 | 2 | 2 | 0 | 11 |
-| 90d | 2026-10-02 | 0 | 11 | 2 | 6 | 0 | 23 |
-| last180d | 2026-07-04 | 1 | 17 | 2 | 18 | 0 | 94 |
-| 360d | 2026-01-05 | 2 | 22 | 2 | 37 | 0 | 176 |
-| last720d | 2025-01-10 | 3 | 44 | 2 | 65 | 0 | 297 |
+| 30d | 2026-12-02 | 0 | 8 | 1 | 2 | 1 | 11 |
+| last60d | 2026-11-02 | 0 | 8 | 1 | 2 | 1 | 14 |
+| 90d | 2026-10-03 | 0 | 13 | 1 | 6 | 1 | 26 |
+| last180d | 2026-07-05 | 1 | 19 | 1 | 18 | 1 | 97 |
+| 360d | 2026-01-06 | 2 | 24 | 1 | 37 | 1 | 179 |
+| last720d | 2025-01-11 | 3 | 46 | 1 | 65 | 1 | 302 |
 
 ## Release assets
 
@@ -77,6 +77,25 @@ Lowest-scoring checks:
 | [nnn-static-5.3.x86_64.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-static-5.3.x86_64.tar.gz) | 645.6 KiB | `native/linux/x64` |
 | [nnn-v5.3.tar.gz](https://github.com/jarun/nnn/releases/download/v5.3/nnn-v5.3.tar.gz) | 280.0 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **173** distros on [repology.org](https://repology.org/project/nnn). **58** are ✅ on the latest upstream release, **104** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.3` | ✅ latest |
+| Debian 14 | `5.3` | ✅ latest |
+| Debian 13 | `5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9` | ⚠️ outdated |
+| Arch | `5.3` | ✅ latest |
+| Homebrew | `5.3` | ✅ latest |
+| Fedora rawhide | `5.3` | ✅ latest |
+| Nix unstable | `5.3` | ✅ latest |
+| Void | `5.3` | ✅ latest |
+| Alpine edge | `5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nnn` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +105,4 @@ Install metadata for nnn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:12Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:32:07Z._
