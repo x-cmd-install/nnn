@@ -1,3 +1,22 @@
+- repo: pld
+  srcname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "3.5"
+  origversion: 3.5-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
 - repo: pureos_landing
   subrepo: landing/main
   srcname: nnn
@@ -50,17 +69,56 @@
     - szlin@debian.org
   categories:
     - misc
-- repo: manjaro_testing
-  subrepo: extra
+- repo: crux_38
+  subrepo: contrib
+  srcname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: null
+  status: newest
+  summary: Tiny, lightning fast, feature-packed file manager
+  maintainers:
+    - tbier@posteo.de
+- repo: cygwin
   srcname: nnn
   binname: nnn
   visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  summary: The fastest terminal file manager ever written.
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  summary: a full-featured terminal file manager
+  maintainers:
+    - federico.kircheis@cygwin
   licenses:
     - BSD-2-Clause
+  categories:
+    - Utils
+- repo: cygwin
+  srcname: nnn
+  binname: nnn-debuginfo
+  visiblename: nnn-debuginfo
+  version: "5.0"
+  origversion: 5.0-1
+  status: outdated
+  summary: a full-featured terminal file manager
+  maintainers:
+    - federico.kircheis@cygwin
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Debug
+- repo: openbsd
+  srcname: sysutils/nnn
+  binname: nnn
+  visiblename: sysutils/nnn
+  version: "5.3"
+  origversion: 5.3p0
+  status: newest
+  summary: the missing terminal file browser for X
+  maintainers:
+    - horrad@horrad.de
+  categories:
+    - sysutils
 - repo: aerynos
   srcname: nnn
   visiblename: nnn
@@ -148,17 +206,6 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-  summary: The fastest terminal file manager ever written.
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_19
   subrepo: community
   srcname: nnn
@@ -770,16 +817,6 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
-- repo: crux_37
-  subrepo: contrib
-  srcname: nnn
-  visiblename: nnn
-  version: "5.1"
-  origversion: null
-  status: outdated
-  summary: Tiny, lightning fast, feature-packed file manager
-  maintainers:
-    - tbier@posteo.de
 - repo: alpine_edge
   subrepo: community
   srcname: nnn
@@ -793,6 +830,19 @@
     - jakub@jirutka.cz
   licenses:
     - BSD-2-Clause
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "3.5"
+  origversion: 3.5-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
 - repo: alt_p11
   srcname: nnn
   binnames:
@@ -959,57 +1009,16 @@
   summary: Full-featured terminal file manager.
   licenses:
     - BSD-2 Clause
-- repo: crux_38
+- repo: crux_37
   subrepo: contrib
   srcname: nnn
   visiblename: nnn
-  version: "5.3"
+  version: "5.1"
   origversion: null
-  status: newest
+  status: outdated
   summary: Tiny, lightning fast, feature-packed file manager
   maintainers:
     - tbier@posteo.de
-- repo: cygwin
-  srcname: nnn
-  binname: nnn
-  visiblename: nnn
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  summary: a full-featured terminal file manager
-  maintainers:
-    - federico.kircheis@cygwin
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Utils
-- repo: cygwin
-  srcname: nnn
-  binname: nnn-debuginfo
-  visiblename: nnn-debuginfo
-  version: "5.0"
-  origversion: 5.0-1
-  status: outdated
-  summary: a full-featured terminal file manager
-  maintainers:
-    - federico.kircheis@cygwin
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Debug
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "3.5"
-  origversion: 3.5-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
 - repo: debian_12
   subrepo: bookworm/main
   srcname: nnn
@@ -1214,20 +1223,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1.fc43
-  status: newest
-  summary: The missing terminal file browser for X
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: nnn
   binnames:
@@ -1241,15 +1236,15 @@
     - BSD-2-Clause
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
+- repo: fedora_43
+  subrepo: updates
   srcname: nnn
   binnames:
     - nnn
   visiblename: nnn
-  version: "5.2"
-  origversion: 5.2-1.fc44
-  status: legacy
+  version: "5.3"
+  origversion: 5.3-1.fc43
+  status: newest
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1264,6 +1259,20 @@
   version: "5.3"
   origversion: 5.3-1.fc44
   status: newest
+  summary: The missing terminal file browser for X
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: nnn
+  binnames:
+    - nnn
+  visiblename: nnn
+  version: "5.2"
+  origversion: 5.2-1.fc44
+  status: legacy
   summary: The missing terminal file browser for X
   licenses:
     - BSD-2-Clause
@@ -1462,6 +1471,28 @@
   summary: The fastest terminal file manager ever written.
   licenses:
     - BSD-2-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: nnn
+  binname: nnn
+  visiblename: nnn
+  version: "5.3"
+  origversion: 5.3-1
+  status: newest
+  summary: The fastest terminal file manager ever written.
+  licenses:
+    - BSD-2-Clause
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: nnn
@@ -1550,18 +1581,6 @@
     - sikmir@disroot.org
   licenses:
     - BSD-2-Clause
-- repo: openbsd
-  srcname: sysutils/nnn
-  binname: nnn
-  visiblename: sysutils/nnn
-  version: "5.3"
-  origversion: 5.3p0
-  status: newest
-  summary: the missing terminal file browser for X
-  maintainers:
-    - horrad@horrad.de
-  categories:
-    - sysutils
 - repo: openbsd
   srcname: sysutils/nnn
   binname: nnn
@@ -1787,25 +1806,6 @@
     - sjmulder@netbsd.org
   categories:
     - sysutils
-- repo: pld
-  srcname: nnn
-  visiblename: nnn
-  version: "5.3"
-  origversion: 5.3-1
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: nnn
-  binnames:
-    - nnn
-  visiblename: nnn
-  version: "3.5"
-  origversion: 3.5-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
 - repo: ravenports
   srcname: nnn
   binname: nnn
@@ -1969,9 +1969,9 @@
 - repo: spack
   srcname: nnn
   visiblename: nnn
-  version: "5.0"
+  version: "5.3"
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - fthaler@spack
   licenses:
